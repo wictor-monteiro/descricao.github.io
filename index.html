@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Descrição</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+body {
+    background: radial-gradient(circle, #d1f07d 0%, #f3fc78 100%);
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+    font-family: 'VT323', monospace;
+    color: black;
+}
+
+/* botão menu */
+.btn-menu {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    background: #f3fc78;
+    border: 2px solid black;
+    color: black;
+    text-decoration: none;
+
+    padding: 10px 16px;
+
+    font-family: 'Press Start 2P', cursive;
+    font-size: 9px;
+
+    box-shadow: 0 0 12px rgba(0,255,153,0.6);
+    transition: 0.3s;
+}
+
+.btn-menu:hover {
+    background: #00ff99;
+    color: black;
+}
+
+/* título */
+h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 48px;
+    margin-bottom: 40px;
+    color: #e90707;
+    text-shadow: 3px 3px 0 #00aa66;
+}
+h1:hover {
+    text-shadow: 0.04em 0.04em #fc0049, 0.08em 0.08em #fe8f01,
+      0.12em 0.12em #fdf21f, 0.16em 0.16em #3fdf4b, 0.2em 0.2em #3462fe;
+}
+
+/* bloco principal */
+.text-wrapper {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(247, 242, 242, 0.6);
+    border: 3px dashed black;
+    padding: 30px;
+}
+
+/* seções */
+.section {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.section h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #e90707;
+}
+
+.section p {
+    font-size: 28px;
+    line-height: 1.8;
+}
+
+/* efeito CRT leve */
+.scanlines {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(252, 184, 184, 0.03),
+        rgba(255,255,255,0.03) 1px,
+        transparent 2px,
+        transparent 4px
+    );
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="scanlines"></div>
+
+<a href="menu.html" class="btn-menu">
+<i class="fa fa-home fa-2x"></i>
+</a>
+
+<h1>DESCRIÇÃO DO L.E.M.</h1>
+
+<div class="text-wrapper">
+
+   <div class="section">
+        <h2>▌OBJETIVOS DA DISCIPLINA</h2>
+        <p style="text-indent: 20px;">
+        A disciplina Laboratório de Ensino de Matemática tem como objetivo
+        articular teoria e prática pedagógica, proporcionando experiências
+        didáticas que auxiliam na compreensão dos processos de ensino e
+        aprendizagem. Por meio de atividades investigativas, jogos e materiais
+        manipuláveis, o futuro professor desenvolve autonomia, criatividade e
+        senso crítico sobre sua atuação em sala de aula.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>▌RELATOS DOS TRABALHOS DESENVOLVIDOS</h2>
+        <p style="text-indent: 20px;">
+        Durante o semestre foram construídos jogos didáticos, sequências
+        investigativas, oficinas com material concreto, além da produção de
+        planos de atividade voltados para a educação básica. Essas experiências
+        permitiram compreender a importância da adaptação de estratégias
+        conforme o perfil da turma, promovendo a aprendizagem ativa e a
+        participação dos estudantes.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>▌ANÁLISE CRÍTICA DAS PRÁTICAS</h2>
+        <p style="text-indent: 20px;">
+        As atividades realizadas evidenciaram que o uso de recursos lúdicos
+        não deve ser encarado apenas como entretenimento, mas como ferramenta
+        pedagógica planejada. Observou-se a necessidade de fundamentação
+        teórica, avaliação contínua e reflexão sobre os resultados obtidos,
+        reforçando o papel do professor como mediador do conhecimento.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>▌IMPORTÂNCIA PARA A FORMAÇÃO DOCENTE</h2>
+        <p style="text-indent: 20px;">
+        O Laboratório de Ensino de Matemática contribui significativamente
+        para a formação inicial do professor, ao possibilitar o contato com
+        metodologias ativas, resolução de problemas e uso de tecnologias
+        educacionais. Essas vivências fortalecem a construção da identidade
+        profissional docente e ampliam a compreensão sobre os desafios da
+        prática escolar.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
